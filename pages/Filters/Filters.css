@@ -1,0 +1,84 @@
+.filter-header span {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+}
+
+.filter-header {
+    padding: 20px 10px;
+
+}
+
+.refresh-icon {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    display: block;
+
+}
+
+.refresh-icon:active {
+    transform: rotate(360deg);
+    transition: transform 0.5s ease-in-out;
+}
+
+.filters {
+    width: 18%;
+    border-right: 1px solid #dedede;
+}
+
+.filter-search input {
+    border: none;
+    background-color: rgb(240, 239, 239);
+    outline: none;
+    margin: 5px 0 0 4px;
+    padding-left: 7px;
+    border-radius: 2px;
+    font-size: 12px;
+    width: 100%;
+    height: 30px;
+
+
+}
+
+.filter-search {
+
+    padding: 13px;
+
+    border-bottom: 1px solid #dedede;
+
+
+}
+
+.filter-search span {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.filter-price {
+    padding: 20px;
+   border-bottom: 1px solid #dedede;
+}
+
+.filter-price span {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.high-low-filter {
+    margin-top: 10px;
+    display:flex;
+    gap:10px;
+}
+
+.high-low-filter label {
+    cursor: pointer;
+}
+
+.high-low-filter input {
+    width: 15px;
+    cursor: pointer;
+}

@@ -1,0 +1,151 @@
+.cart-container{
+    max-width:100%;
+    width:60%;
+    margin:20px auto;
+    display: flex;
+    align-items: start;
+}
+
+.cart-item-section{
+   flex:1;
+   padding:16px; 
+}
+
+.cart-delivery-service{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-delivery-service span{
+    font-size: 14px;
+    font-weight: 600;
+    color: #3d3d3d;
+
+}
+
+
+.cart-delivery-service button{
+   color: #ff3f6c;
+   border:none;
+   outline: none;
+   font-size: 12px;
+   font-weight: 600;
+   padding: 5px 10px;
+   border :1px solid #ff3f6c;
+   cursor: pointer;
+   border-radius: 5px;
+   background: transparent;
+}
+
+.cart-items{
+    margin-top: 20px;
+
+}
+
+.cart-items span{
+    font-size: 14px;
+    font-weight: 600;
+    color:#3d3d3d;
+    letter-spacing: 1px;
+
+}
+
+.cart-item-container{
+    margin-top:20px;
+    max-height:60vh;
+    overflow:auto;
+    padding-right:12px ;
+}
+
+.cart-item-container::-webkit-scrollbar{
+    width: 6px;
+}
+.cart-item-container::-webkit-scrollbar-thumb{
+    background: #ff3f6c;
+    border-radius: 10px;
+}
+.cart-item-container::-webkit-scrollbar-track{
+    background: #fefefe;
+}
+
+.cart-billing-section{
+    width:35%;
+    border-left: 1px solid #a8a8a8;
+    padding: 10px 16px;
+
+}
+
+.cart-bill-coupon{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cart-bill-coupon span{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cart-bill-coupon button{
+    color:#ff3f6c;
+    border:none;
+    outline:none;
+    font-size: 12px;
+    font-weight: 600;
+    padding:5px 10px;
+    border :1px solid #ff3f6c;
+    cursor :pointer;
+    background: transparent;
+}
+
+
+.cart-bill span{
+    font-size :12px;
+    font-weight: 600;
+
+}
+
+.cart-bill table{
+    margin-top: 20px;
+    border-collapse: collapse;
+    
+}
+
+.cart-bill table tr td:first-child{
+    width:30%;
+}
+
+.cart-bill table tr td:last-child{
+    text-align:right;
+}
+
+.cart-bill table tr td{
+    font-size: 14px;
+    padding: 10px 5px;
+}
+
+.total-amount td{
+    font-size: 18px !important;
+    font-weight: bold;
+
+}
+
+.cart-bill button{
+ background: #ff3f6c;
+ border: none;
+ outline: none;
+ font-size: 12px;
+ font-weight: 600;
+ padding:15px;
+ width: 100%;
+ color:#fefefe;
+ cursor:pointer;
+}
+
+.cart-bill button:active{
+    scale:0.95;
+}
+

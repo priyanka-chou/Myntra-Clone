@@ -1,0 +1,27 @@
+.empty-cart{
+
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 18vh;
+}
+.empty-cart span{
+
+    font-size: 20px;
+    font-weight: 700;
+    
+}
+.empty-cart button{
+
+    border:1px solid #ff3f6c;
+    color: #ff3f6c;
+    font-size: 12px;
+    padding: 10px 20px;
+    font-weight: 650;
+
+}
+.empty-cart button:active{
+
+    scale:0.7;
+}

@@ -1,0 +1,20 @@
+.products{
+    padding: 12px 0;
+    
+}
+.products-content{
+    display: flex;
+    gap: 25px;
+    flex:1;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: center;
+    padding: 24px;
+}
+.breadcrumb{
+    
+    font-size: 12px;
+   letter-spacing: 0.8px;
+    padding: 10px ;
+}
+

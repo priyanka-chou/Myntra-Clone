@@ -1,0 +1,38 @@
+.wishlist-container{
+    max-width: 100%;
+    width: 45%;
+    margin: 20px auto;
+    padding: 0 24px;
+}
+
+.wishlist-header span{
+    font-size: 18px;
+    font-weight: 700;
+    color: #222222;
+}
+.wishlist-content{
+    height:80vh;
+    overflow:auto;
+    margin-top: 10px;
+    padding-left:10px; 
+
+}
+
+.wishlist-content::-webkit-scrollbar{
+    width: 6px;
+}
+.wishlist-content::-webkit-scrollbar-thumb{
+    background: #ff3f6c;
+    border-radius: 10px;
+}
+.wishlist-content::-webkit-scrollbar-track{
+    background: #fefefe;
+}
+.wishlist-content span{
+    font-size: 14px;
+    font-weight: 600;
+    color: #a1a1a1;
+    display: block;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
